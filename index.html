@@ -14,7 +14,6 @@
   }
   body { font-family: 'Noto Sans KR', -apple-system, sans-serif; background: #F8FAFC; min-height: 100vh; display: flex; flex-direction: column; align-items: center; }
 
-  /* Header */
   .header { width:100%; background:var(--navy); color:white; padding:14px 20px; display:flex; align-items:center; gap:12px; box-shadow:0 2px 8px rgba(0,0,0,.15); position:sticky; top:0; z-index:100; }
   .header-icon { width:38px; height:38px; background:var(--accent); border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; }
   .header-info h1 { font-size:15px; font-weight:700; }
@@ -22,25 +21,20 @@
   .status-dot { width:8px; height:8px; border-radius:50%; background:#22C55E; margin-left:auto; animation:pulse 2s infinite; }
   @keyframes pulse { 0%,100%{box-shadow:0 0 0 3px rgba(34,197,94,.2)} 50%{box-shadow:0 0 0 6px rgba(34,197,94,.1)} }
 
-  /* Container */
   .container { width:100%; max-width:860px; display:flex; flex-direction:column; height:calc(100vh - 66px); }
 
-  /* Category tabs */
   .cat-tabs { padding:10px 16px 0; background:white; border-bottom:1px solid var(--border); display:flex; gap:6px; flex-wrap:wrap; }
   .cat-tab { padding:5px 12px; border-radius:20px 20px 0 0; font-size:12px; font-weight:500; cursor:pointer; border:1px solid var(--border); border-bottom:none; background:var(--lgray); color:var(--gray); transition:all .15s; white-space:nowrap; }
   .cat-tab.active { background:var(--navy); color:white; border-color:var(--navy); }
 
-  /* Quick buttons */
   .quick-section { padding:10px 16px 8px; background:white; border-bottom:1px solid var(--border); }
   .quick-label { font-size:11px; color:var(--gray); font-weight:500; margin-bottom:6px; text-transform:uppercase; letter-spacing:.05em; }
   .quick-btns { display:flex; gap:5px; flex-wrap:wrap; }
   .quick-btn { background:var(--sky); border:1px solid #BFDBFE; color:var(--blue); padding:4px 11px; border-radius:20px; font-size:12px; font-family:inherit; cursor:pointer; transition:all .15s; font-weight:500; white-space:nowrap; }
   .quick-btn:hover { background:var(--blue); color:white; border-color:var(--blue); }
 
-  /* Chat area */
   .chat-area { flex:1; overflow-y:auto; padding:18px; display:flex; flex-direction:column; gap:14px; scroll-behavior:smooth; }
 
-  /* Messages */
   .msg-row { display:flex; gap:9px; align-items:flex-end; }
   .msg-row.user { flex-direction:row-reverse; }
   .avatar { width:32px; height:32px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:14px; flex-shrink:0; }
@@ -58,13 +52,29 @@
   .warn { margin-top:9px; padding:8px 11px; background:#FEF2F2; border-left:3px solid var(--red); border-radius:4px; font-size:12px; color:#991B1B; }
   .time { font-size:10px; color:#CBD5E1; margin-top:3px; padding:0 4px; align-self:flex-end; }
 
-  /* Typing indicator */
-  .typing { display:flex; gap:4px; align-items:center; padding:13px 15px; background:white; border:1px solid var(--border); border-radius:16px; border-bottom-left-radius:4px; width:fit-content; box-shadow:0 1px 4px rgba(0,0,0,.06); }
-  .typing span { width:7px; height:7px; border-radius:50%; background:#CBD5E1; animation:bounce 1.2s infinite; }
-  .typing span:nth-child(2){animation-delay:.2s} .typing span:nth-child(3){animation-delay:.4s}
-  @keyframes bounce { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-5px);background:var(--blue)} }
+  /* 현황 카드 */
+  .status-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:10px; }
+  .status-card { background:var(--lgray); border-radius:10px; padding:12px; text-align:center; border:1px solid var(--border); }
+  .status-card .s-num { font-size:28px; font-weight:700; color:var(--navy); }
+  .status-card .s-label { font-size:11px; color:var(--gray); margin-top:4px; }
+  .status-card.blue .s-num { color:var(--blue); }
+  .status-card.teal .s-num { color:var(--teal); }
+  .status-card.amber .s-num { color:var(--amber); }
+  .status-card.red .s-num { color:var(--red); }
+  .status-card.green .s-num { color:var(--green); }
 
-  /* Checklist card */
+  .detail-table { width:100%; border-collapse:collapse; margin-top:10px; font-size:12px; }
+  .detail-table th { background:var(--navy); color:white; padding:6px 10px; text-align:left; }
+  .detail-table td { padding:6px 10px; border-bottom:1px solid var(--border); color:var(--dgray); }
+  .detail-table tr:nth-child(even) td { background:var(--lgray); }
+  .badge { display:inline-block; padding:2px 8px; border-radius:10px; font-size:11px; font-weight:600; }
+  .badge.done { background:#DCFCE7; color:#16A34A; }
+  .badge.ing { background:#FEF9C3; color:#D97706; }
+  .badge.none { background:#FEE2E2; color:#DC2626; }
+
+  .update-note { margin-top:10px; padding:8px 11px; background:var(--sky); border-left:3px solid var(--blue); border-radius:4px; font-size:11px; color:var(--gray); }
+
+  /* 체크리스트 */
   .checklist-card { margin-top:10px; border:1px solid var(--border); border-radius:10px; overflow:hidden; }
   .checklist-header { background:var(--navy); color:white; padding:8px 13px; font-size:12px; font-weight:600; }
   .checklist-item { display:flex; align-items:flex-start; gap:10px; padding:9px 13px; border-bottom:1px solid var(--border); font-size:12.5px; color:var(--dgray); cursor:pointer; }
@@ -76,7 +86,11 @@
   .check-box.checked::after { content:'✓'; font-size:10px; font-weight:bold; color:white; }
   .checklist-item.checked-item > span { text-decoration:line-through; color:#94A3B8; }
 
-  /* Input area */
+  .typing { display:flex; gap:4px; align-items:center; padding:13px 15px; background:white; border:1px solid var(--border); border-radius:16px; border-bottom-left-radius:4px; width:fit-content; box-shadow:0 1px 4px rgba(0,0,0,.06); }
+  .typing span { width:7px; height:7px; border-radius:50%; background:#CBD5E1; animation:bounce 1.2s infinite; }
+  .typing span:nth-child(2){animation-delay:.2s} .typing span:nth-child(3){animation-delay:.4s}
+  @keyframes bounce { 0%,60%,100%{transform:translateY(0)} 30%{transform:translateY(-5px);background:var(--blue)} }
+
   .input-area { padding:14px 18px; background:white; border-top:1px solid var(--border); display:flex; gap:10px; align-items:flex-end; }
   .input-wrap { flex:1; background:var(--lgray); border:1.5px solid var(--border); border-radius:14px; padding:9px 15px; display:flex; align-items:flex-end; gap:8px; transition:border-color .15s; }
   .input-wrap:focus-within { border-color:var(--blue); background:white; }
@@ -85,6 +99,24 @@
   .send-btn { width:38px; height:38px; background:var(--blue); border:none; border-radius:10px; color:white; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:16px; transition:all .15s; flex-shrink:0; }
   .send-btn:hover { background:var(--navy); transform:scale(1.05); }
   .send-btn:disabled { background:#CBD5E1; transform:none; cursor:not-allowed; }
+
+  /* 비밀번호 모달 */
+  .modal-overlay { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.5); z-index:999; align-items:center; justify-content:center; }
+  .modal-overlay.show { display:flex; }
+  .modal-box { background:white; border-radius:16px; padding:32px 28px; width:320px; text-align:center; box-shadow:0 8px 32px rgba(0,0,0,0.2); }
+  .modal-icon { font-size:40px; margin-bottom:12px; }
+  .modal-title { font-size:17px; font-weight:700; color:var(--navy); margin-bottom:6px; }
+  .modal-desc { font-size:13px; color:var(--gray); margin-bottom:20px; line-height:1.5; }
+  .pw-input { width:100%; padding:10px 14px; border:1.5px solid var(--border); border-radius:10px; font-size:15px; text-align:center; letter-spacing:4px; outline:none; font-family:inherit; transition:border-color .15s; }
+  .pw-input:focus { border-color:var(--blue); }
+  .pw-input.error { border-color:var(--red); animation:shake .3s; }
+  @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-6px)} 75%{transform:translateX(6px)} }
+  .pw-error { color:var(--red); font-size:12px; margin-top:8px; height:16px; }
+  .modal-btns { display:flex; gap:10px; margin-top:18px; }
+  .btn-confirm { flex:1; background:var(--navy); color:white; border:none; padding:10px; border-radius:10px; font-size:14px; font-weight:500; font-family:inherit; cursor:pointer; transition:background .15s; }
+  .btn-confirm:hover { background:var(--blue); }
+  .btn-cancel { flex:1; background:var(--lgray); color:var(--gray); border:none; padding:10px; border-radius:10px; font-size:14px; font-family:inherit; cursor:pointer; }
+  .btn-cancel:hover { background:var(--border); }
   .disclaimer { text-align:center; font-size:11px; color:#CBD5E1; padding:5px; }
 </style>
 </head>
@@ -100,19 +132,17 @@
 </div>
 
 <div class="container">
-
-  <!-- 카테고리 탭 -->
   <div class="cat-tabs">
-    <div class="cat-tab active" onclick="setCategory('all')">전체</div>
-    <div class="cat-tab" onclick="setCategory('신청방법')">신청 방법</div>
-    <div class="cat-tab" onclick="setCategory('오류')">오류 해결</div>
-    <div class="cat-tab" onclick="setCategory('보강방식')">보강 방식</div>
-    <div class="cat-tab" onclick="setCategory('출결')">출결·시수</div>
-    <div class="cat-tab" onclick="setCategory('기간수정')">기간·수정</div>
-    <div class="cat-tab" onclick="setCategory('체크리스트')">체크리스트</div>
+    <div class="cat-tab active" onclick="setCategory('all',this)">전체</div>
+    <div class="cat-tab" onclick="setCategory('신청방법',this)">신청 방법</div>
+    <div class="cat-tab" onclick="setCategory('오류',this)">오류 해결</div>
+    <div class="cat-tab" onclick="setCategory('보강방식',this)">보강 방식</div>
+    <div class="cat-tab" onclick="setCategory('출결',this)">출결·시수</div>
+    <div class="cat-tab" onclick="setCategory('기간수정',this)">기간·수정</div>
+    <div class="cat-tab" onclick="setCategory('체크리스트',this)">체크리스트</div>
+    <div class="cat-tab" onclick="setCategory('현황',this)">📊 신청 현황</div>
   </div>
 
-  <!-- 빠른 버튼 -->
   <div class="quick-section">
     <div class="quick-label" id="quickLabel">자주 묻는 질문</div>
     <div class="quick-btns" id="quickBtns"></div>
@@ -124,7 +154,8 @@
       <div>
         <div class="bubble bot">
           안녕하세요! <b>연세대학교 휴보강 도우미</b>입니다. 😊<br><br>
-          위 카테고리 탭이나 버튼을 눌러 질문하시거나, 궁금한 내용을 직접 입력해 주세요.
+          위 카테고리 탭이나 버튼을 눌러 질문하시거나, 궁금한 내용을 직접 입력해 주세요.<br><br>
+          <b>📊 신청 현황</b> 탭에서 이번 학기 사전 신청 현황도 확인하실 수 있습니다.
         </div>
         <div class="time">학사지원팀 AI 안내 서비스</div>
       </div>
@@ -142,192 +173,192 @@
   <div class="disclaimer">※ AI 안내 서비스입니다. 복잡한 사안은 학사지원팀에 문의해 주세요.</div>
 </div>
 
+
+<!-- 비밀번호 모달 -->
+<div class="modal-overlay" id="pwModal">
+  <div class="modal-box">
+    <div class="modal-icon">🔐</div>
+    <div class="modal-title">담당자 전용 메뉴</div>
+    <div class="modal-desc">신청 현황은 학사지원팀 담당자만<br>확인할 수 있습니다.<br>비밀번호를 입력해 주세요.</div>
+    <input class="pw-input" type="password" id="pwInput" maxlength="6" placeholder="• • • • • •"
+      onkeydown="if(event.key==='Enter') confirmPw()">
+    <div class="pw-error" id="pwError"></div>
+    <div class="modal-btns">
+      <button class="btn-cancel" onclick="closePwModal()">취소</button>
+      <button class="btn-confirm" onclick="confirmPw()">확인</button>
+    </div>
+  </div>
+</div>
+
 <script>
-// ── Q&A 데이터베이스 ──────────────────────────────
+// ════════════════════════════════════════════════
+// ★ 담당자 업데이트 구역 ★
+// 구글시트 응답 확인 후 아래 숫자/내용을 수정하세요
+// ════════════════════════════════════════════════
+const STATUS_DATA = {
+  lastUpdated: "2026-07-19",        // ← 업데이트 날짜
+  total:       3,                    // ← 전체 사전 신청 건수
+  daemyeon:    2,                    // ← 대면 보강 건수
+  video:       1,                    // ← 동영상 보강 건수
+  roomNeeded:  1,                    // ← 강의실 필요 건수
+  roomNotNeeded: 1,                  // ← 강의실 불필요 건수
+  roomTBD:     1,                    // ← 강의실 미응답 건수
+
+  // 신청 상세 내역 (구글시트에서 확인 후 추가/수정)
+  details: [
+    { name:"Y1001188", dept:"공과대학",       subject:"공학수학",    method:"대면 보강",            date:"2026-07-06", room:"기존 강의실 그대로", status:"결재완료" },
+    { name:"Y2003456", dept:"AI융합대학",     subject:"인공지능개론", method:"동영상(중복허용)",     date:"2026-07-10", room:"불필요",             status:"결재중" },
+    { name:"Y1009871", dept:"언더우드국제학부",subject:"서양철학사",  method:"대면 보강",            date:"2026-07-12", room:"필요",               status:"미신청" },
+  ]
+};
+// ════════════════════════════════════════════════
+
+// Q&A 데이터베이스
 const QNA = [
-  // 신청 방법
-  {
-    cat:'신청방법', keys:['신청방법','신청 방법','어떻게','절차','어디서','순서','메뉴'],
-    label:'📌 신청 방법',
+  { cat:'신청방법', keys:['신청방법','신청 방법','어떻게','절차','어디서','순서','메뉴'],
     answer:`<div class="bubble-tag">📌 신청 방법</div>
 <b>휴보강 신청 절차</b><br><br>
-<div class="step"><div class="step-num">1</div><div class="step-text">연세포털(portal.yonsei.ac.kr) → 학사행정 → 수업 → 보강관리 → <b>휴보강신청</b></div></div>
+<div class="step"><div class="step-num">1</div><div class="step-text">연세포털 → 학사행정 → 수업 → 보강관리 → <b>휴보강신청</b></div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text">학년도/학기 선택 후 <b>[조회]</b> 클릭</div></div>
 <div class="step"><div class="step-num">3</div><div class="step-text">휴강기간·휴강구분 입력 후 <b>[휴강대상강좌생성]</b> 클릭</div></div>
 <div class="step"><div class="step-num">4</div><div class="step-text">보강하지 않을 강의 체크 후 <b>[삭제]</b> ⚠️ 가장 흔한 오류!</div></div>
 <div class="step"><div class="step-num">5</div><div class="step-text">보강형태·보강일자·보강교시·강의실 입력 후 <b>[저장]</b></div></div>
-<div class="step"><div class="step-num">6</div><div class="step-text">결재요청할 과목 선택 → <b>[결재요청]</b> → 결재선 지정 → <b>[기안하기]</b></div></div>
-<div class="note">📌 개설학과와 소속학과가 다른 경우 결재선이 달라집니다!</div>`
-  },
-  {
-    cat:'신청방법', keys:['결재선','결재 선','기안','결재라인'],
-    label:'📋 결재선 지정',
+<div class="step"><div class="step-num">6</div><div class="step-text">결재요청 과목 선택 → <b>[결재요청]</b> → 결재선 지정 → <b>[기안하기]</b></div></div>
+<div class="note">📌 개설학과와 소속학과가 다른 경우 결재선이 달라집니다!</div>` },
+
+  { cat:'신청방법', keys:['결재선','결재 선','기안','결재라인'],
     answer:`<div class="bubble-tag">📋 결재선 지정</div>
 <b>교원 유형별 결재라인</b><br><br>
-<div class="step"><div class="step-num">①</div><div class="step-text"><b>일반 교원 (전임·비전임)</b><br>기안(본인) → 과목 개설학과장 → 소속 학과장 → 소속대학 교학부학장</div></div>
-<div class="step"><div class="step-num">②</div><div class="step-text"><b>소속대학 부학장 보직 중인 교원</b><br>기안(본인) → 과목 개설학과장 → 소속 학과장</div></div>
-<div class="step"><div class="step-num">③</div><div class="step-text"><b>명예특임·산학특임 교원</b><br>기안(본인) → 강의개설기관 교학부학장</div></div>
-<div class="note">⭐ 개설학과 ≠ 소속학과인 경우에만 과목 개설학과장 결재 추가</div>`
-  },
+<div class="step"><div class="step-num">①</div><div class="step-text"><b>일반 교원 (전임·비전임)</b><br>기안 → 과목 개설학과장 → 소속 학과장 → 소속대학 교학부학장</div></div>
+<div class="step"><div class="step-num">②</div><div class="step-text"><b>소속대학 부학장 보직 중인 교원</b><br>기안 → 과목 개설학과장 → 소속 학과장</div></div>
+<div class="step"><div class="step-num">③</div><div class="step-text"><b>명예특임·산학특임 교원</b><br>기안 → 강의개설기관 교학부학장</div></div>
+<div class="note">⭐ 개설학과 ≠ 소속학과인 경우에만 과목 개설학과장 결재 추가</div>` },
 
-  // 오류 해결
-  {
-    cat:'오류', keys:['저장','오류','입력값','안돼','안 돼','안되','안 되','저장이'],
-    label:'⚠️ 저장 오류',
+  { cat:'오류', keys:['저장','오류','입력값','안돼','안되'],
     answer:`<div class="bubble-tag">⚠️ 저장 오류 해결</div>
-<b>'입력값 없음' 오류 원인</b><br><br>
 휴강대상강좌생성 후 <b>보강하지 않을 강의를 삭제하지 않은 것</b>이 원인입니다.<br><br>
 <div class="step"><div class="step-num">1</div><div class="step-text">보강 계획 없는 강의의 왼쪽 <b>체크박스 선택</b></div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text"><b>[삭제]</b> 버튼으로 목록에서 제거</div></div>
 <div class="step"><div class="step-num">3</div><div class="step-text">남은 강의에만 보강정보 입력 후 저장</div></div>
-<div class="success">✅ 보강 계획 없는 강의 = 반드시 삭제 후 저장!</div>`
-  },
-  {
-    cat:'오류', keys:['강의실중복','강의실 중복','중복','공간'],
-    label:'🏫 강의실 중복',
+<div class="success">✅ 보강 계획 없는 강의 = 반드시 삭제 후 저장!</div>` },
+
+  { cat:'오류', keys:['강의실중복','강의실 중복','중복','공간'],
     answer:`<div class="bubble-tag">🏫 강의실 중복 오류</div>
-해당 시간에 다른 강의가 강의실을 이미 사용 중인 경우입니다.<br><br>
 <div class="step"><div class="step-num">1</div><div class="step-text"><b>기획팀 공간담당자</b>에게 연락</div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text">해당 시간 기존 강의실 사용 내역 삭제 요청</div></div>
 <div class="step"><div class="step-num">3</div><div class="step-text">삭제 완료 후 다시 신청</div></div>
-<div class="note">📌 담당자 조치 없이는 강의실 중복 오류가 해결되지 않습니다.</div>`
-  },
+<div class="note">📌 담당자 조치 없이는 강의실 중복 오류가 해결되지 않습니다.</div>` },
 
-  // 보강 방식
-  {
-    cat:'보강방식', keys:['zoom','줌','실시간','온라인','화상','방식'],
-    label:'🎥 보강 방식',
+  { cat:'보강방식', keys:['zoom','줌','실시간','온라인','화상','방식','종류'],
     answer:`<div class="bubble-tag">🎥 보강 방식 안내</div>
 <b>Zoom 등 실시간 온라인 보강은 불가합니다.</b><br><br>
-허용 보강 형태 3가지:<br><br>
 <div class="step"><div class="step-num">①</div><div class="step-text"><b>대면 보강</b> — 강의실 직접 진행<br><small style="color:#64748B">원래 수업시간과 다른 일시로 설정</small></div></div>
 <div class="step"><div class="step-num">②</div><div class="step-text"><b>동영상(중복수강허용)</b> — 런어스 콘텐츠 등록<br><small style="color:#64748B">원래 수업일시와 동일하게 입력 가능</small></div></div>
 <div class="step"><div class="step-num">③</div><div class="step-text"><b>동영상(중복수강불가)</b> — 런어스 등록 + 강의실 지정<br><small style="color:#64748B">원래 수업시간과 다른 일시로 설정</small></div></div>
-<div class="note">📌 동영상 보강 시 런어스(ys.learnus.org)에 반드시 콘텐츠 등록 필요!</div>`
-  },
-  {
-    cat:'보강방식', keys:['대체강사','대체 강사','같은시간','동일시간','기존수업시간','기존 수업'],
-    label:'🚫 기존 시간 보강',
+<div class="note">📌 동영상 보강 시 런어스(ys.learnus.org)에 반드시 콘텐츠 등록 필요!</div>` },
+
+  { cat:'보강방식', keys:['대체강사','같은시간','동일시간','기존수업'],
     answer:`<div class="bubble-tag">🚫 신청 불가 케이스</div>
 <b>기존 수업시간과 동일한 시간에는 보강 신청이 불가합니다.</b><br><br>
-대체 강사가 동일 시간에 강의하는 경우, 시스템이 중복으로 인식합니다.<br><br>
 <div class="success">✅ 해결: 해당 수업일에 출결만 정상 체크하시면 수업시수로 인정됩니다.</div>
-<div class="note">📌 출결을 체크한 날짜가 수업시수로 카운트됩니다. 별도 신청 불필요!</div>`
-  },
-  {
-    cat:'보강방식', keys:['자율학습','자율 학습','자율학습기간'],
-    label:'📅 자율학습기간',
-    answer:`<div class="bubble-tag">📅 자율학습기간 보강</div>
-자율학습기간에 기존 수업과 <b>동일한 요일·시간</b>으로 보강 등록 시 중복 처리되어 신청이 불가합니다.<br><br>
-<div class="step"><div class="step-num">✅</div><div class="step-text">기존 수업시간과 <b>다른 일시</b>로 신청하셔야 합니다.</div></div>
-<div class="warn">⚠️ 자율학습기간은 시험 주간 전체 출석 인정 규정이 적용되지 않습니다.</div>`
-  },
+<div class="note">📌 출결을 체크한 날짜가 수업시수로 카운트됩니다. 별도 신청 불필요!</div>` },
 
-  // 출결·시수
-  {
-    cat:'출결', keys:['수업시수','시수','충족','확인','출결확인','출결 확인'],
-    label:'✅ 수업시수 확인',
+  { cat:'보강방식', keys:['자율학습','자율 학습'],
+    answer:`<div class="bubble-tag">📅 자율학습기간 보강</div>
+자율학습기간에 기존 수업과 <b>동일한 요일·시간</b>으로 등록 시 중복 처리되어 신청 불가합니다.<br><br>
+<div class="step"><div class="step-num">✅</div><div class="step-text">기존 수업시간과 <b>다른 일시</b>로 신청하셔야 합니다.</div></div>
+<div class="warn">⚠️ 자율학습기간은 시험 주간 전체 출석 인정 규정이 적용되지 않습니다.</div>` },
+
+  { cat:'출결', keys:['수업시수','시수','충족','출결확인'],
     answer:`<div class="bubble-tag">✅ 수업시수 확인</div>
 <div class="step"><div class="step-num">1</div><div class="step-text"><b>전자출결시스템</b>(ysrollbook.yonsei.ac.kr) 접속</div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text">[스마트출석부] → 해당 과목 클릭</div></div>
 <div class="step"><div class="step-num">3</div><div class="step-text">주차별 출결 현황에서 보강 주차 반영 여부 확인</div></div>
-<div class="note">📌 동영상 보강은 런어스 출결값 연동 완료 후 반영됩니다.</div>`
-  },
-  {
-    cat:'출결', keys:['런어스','learnus','출결연동','출결 연동','동영상출결','연동'],
-    label:'🔗 런어스 출결 연동',
+<div class="note">📌 동영상 보강은 런어스 출결값 연동 완료 후 반영됩니다.</div>` },
+
+  { cat:'출결', keys:['런어스','learnus','출결연동','연동'],
     answer:`<div class="bubble-tag">🔗 런어스 출결 연동</div>
-동영상 보강의 출결은 <b>런어스에서 별도 연동</b>이 필요합니다.<br><br>
 <div class="step"><div class="step-num">1</div><div class="step-text">런어스(ys.learnus.org) → 강의실 홈 → [온라인출석부]</div></div>
 <div class="step"><div class="step-num">2</div><div class="step-text">주차별 출결값 확인</div></div>
-<div class="step"><div class="step-num">3</div><div class="step-text">전자출결시스템(ysrollbook.yonsei.ac.kr) → 해당 과목 클릭</div></div>
-<div class="step"><div class="step-num">4</div><div class="step-text">보강 주차 선택 후 <b>[런어스연동]</b> 버튼 클릭</div></div>
-<div class="warn">⚠️ [런어스연동] 버튼은 포털 결재 완료 후에만 표시됩니다.</div>
-<div class="note">📌 동영상 콘텐츠로 등록한 경우에만 버튼이 생성됩니다.</div>`
-  },
-  {
-    cat:'출결', keys:['시험','8주','16주','시험주간','시험 주간'],
-    label:'📝 시험 주간 출결',
+<div class="step"><div class="step-num">3</div><div class="step-text">전자출결시스템 → 해당 과목 → 보강 주차 선택</div></div>
+<div class="step"><div class="step-num">4</div><div class="step-text"><b>[런어스연동]</b> 버튼 클릭</div></div>
+<div class="warn">⚠️ [런어스연동] 버튼은 포털 결재 완료 후에만 표시됩니다.</div>` },
+
+  { cat:'출결', keys:['시험','8주','16주','시험주간'],
     answer:`<div class="bubble-tag">📝 시험 주간 출결</div>
-<b>시험 주간(8주·16주) 출결 규정</b><br><br>
 <div class="step"><div class="step-num">✅</div><div class="step-text">시험 응시 학생 → 해당 주차 <b>전체 출석 인정</b> 가능</div></div>
 <div class="step"><div class="step-num">❌</div><div class="step-text"><b>자율학습기간</b>은 이 규정 적용 불가</div></div>
-<div class="step"><div class="step-num">⚠️</div><div class="step-text">시험 주간에 보강+시험 동시 진행 시 → 보강 출결 처리 불가 → <b>보강을 다른 날짜로 변경</b></div></div>`
-  },
+<div class="step"><div class="step-num">⚠️</div><div class="step-text">시험+보강 동시 진행 시 → 보강 출결 불가 → <b>보강을 다른 날짜로 변경</b></div></div>` },
 
-  // 기간·수정
-  {
-    cat:'기간수정', keys:['기간','언제까지','마감','신청기간','등록기간'],
-    label:'📅 신청 기간',
+  { cat:'기간수정', keys:['기간','언제까지','마감','신청기간'],
     answer:`<div class="bubble-tag">📅 신청 기간</div>
 <div class="step"><div class="step-num">📌</div><div class="step-text">해당 학기 <b>기말고사 마지막 날</b>까지</div></div>
-<div class="warn">⚠️ 기간 경과 시 시스템 신청 불가. 반드시 기말고사 전에 신청 및 결재 완료!</div>
-<div class="note">📌 결재 완료 후 수정은 학사정보팀 수업 담당자에게 의뢰해야 합니다.</div>`
-  },
-  {
-    cat:'기간수정', keys:['수정','잘못','취소','삭제요청','다시'],
-    label:'🔧 잘못된 신청 수정',
+<div class="warn">⚠️ 기간 경과 시 시스템 신청 불가. 반드시 기말고사 전에 신청 및 결재 완료!</div>` },
+
+  { cat:'기간수정', keys:['수정','잘못','취소','삭제요청'],
     answer:`<div class="bubble-tag">🔧 잘못된 신청 수정</div>
-결재 단계에 따라 처리 방법이 다릅니다.<br><br>
 <div class="step"><div class="step-num">📌</div><div class="step-text"><b>결재 완료 전</b>: 교원이 포털에서 직접 삭제 가능</div></div>
 <div class="step"><div class="step-num">📌</div><div class="step-text"><b>결재 완료 후</b>: 학사정보팀 수업 담당자에게 삭제 요청 필요</div></div>
-<div class="warn">⚠️ 결재 완료 후에는 직접 수정이 불가합니다. 결재 전 반드시 확인!</div>`
-  },
+<div class="warn">⚠️ 결재 완료 후에는 직접 수정이 불가합니다!</div>` },
 
-  // 체크리스트
-  {
-    cat:'체크리스트', keys:['체크리스트','checklist','점검','확인사항','사전확인'],
-    label:'📝 사전 체크리스트',
+  { cat:'체크리스트', keys:['체크리스트','checklist','점검','확인사항'],
     answer:`<div class="bubble-tag">📝 휴보강 신청 사전 체크리스트</div>
 신청 전 아래 항목을 모두 확인해 주세요!
 <div class="checklist-card">
   <div class="checklist-header">📋 신청 전 필수 확인 사항 (10개 항목)</div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>보강 방식 확정 (대면 / 동영상 중복허용 / 동영상 중복불가)<span class="rule">Zoom 등 실시간 온라인 불가</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>보강 일자·시간이 기존 수업시간과 다른 시간으로 설정되어 있는지 확인<span class="rule">기존 수업시간 동일 시 신청 불가</span><span class="note-s">자율학습기간 포함</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>보강 강의실 사전 확인 (다른 강의와 중복 여부)<span class="rule">강의실 중복 시 기획팀 공간담당자 협의 필요</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>Zoom 실시간 보강이 아닌지 확인<span class="rule">실시간 온라인 보강 불가</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>기말고사 마감 전 신청 가능 기간인지 확인<span class="rule">기말고사 마지막날까지 / 기간 초과 시 신청 불가</span><span class="note-s">가장 흔한 오류!</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>보강하지 않는 강의는 목록에서 삭제 후 저장<span class="rule">미삭제 시 저장 오류 발생</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>결재선 정확히 지정 (개설학과장 → 소속학과장 → 교학부학장)<span class="rule">개설학과 ≠ 소속학과 시 결재선 상이</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>동영상 보강 시 런어스에 콘텐츠 등록 여부 확인<span class="rule">런어스 미등록 시 출결 처리 불가</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>동영상 보강 후 런어스 출결값을 전자출결시스템에 연동<span class="rule">결재 완료 후 연동 버튼 활성화</span></span>
-  </div>
-  <div class="checklist-item" onclick="toggleCheck(this)">
-    <div class="check-box"></div>
-    <span>시험 주간(8·16주) 보강+시험 동시 진행 여부 확인<span class="rule">동시 진행 시 보강 출결 불가 → 날짜 변경 필요</span></span>
-  </div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>보강 방식 확정 (대면 / 동영상 중복허용 / 동영상 중복불가)<span class="rule">Zoom 등 실시간 온라인 불가</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>보강 일자·시간이 기존 수업시간과 다른 시간으로 설정되어 있는지 확인<span class="rule">기존 수업시간 동일 시 신청 불가</span><span class="note-s">자율학습기간 포함</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>보강 강의실 사전 확인 (다른 강의와 중복 여부)<span class="rule">강의실 중복 시 기획팀 공간담당자 협의 필요</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>Zoom 실시간 보강이 아닌지 확인<span class="rule">실시간 온라인 보강 불가</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>기말고사 마감 전 신청 가능 기간인지 확인<span class="rule">기말고사 마지막날까지 / 기간 초과 시 신청 불가</span><span class="note-s">가장 흔한 오류!</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>보강하지 않는 강의는 목록에서 삭제 후 저장<span class="rule">미삭제 시 저장 오류 발생</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>결재선 정확히 지정 (개설학과장 → 소속학과장 → 교학부학장)<span class="rule">개설학과 ≠ 소속학과 시 결재선 상이</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>동영상 보강 시 런어스에 콘텐츠 등록 여부 확인<span class="rule">런어스 미등록 시 출결 처리 불가</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>동영상 보강 후 런어스 출결값을 전자출결시스템에 연동<span class="rule">결재 완료 후 연동 버튼 활성화</span></span></div>
+  <div class="checklist-item" onclick="toggleCheck(this)"><div class="check-box"></div><span>시험 주간(8·16주) 보강+시험 동시 진행 여부 확인<span class="rule">동시 진행 시 보강 출결 불가 → 날짜 변경 필요</span></span></div>
 </div>
-<div class="success">✅ 모든 항목 확인 후 신청하시면 오류를 예방할 수 있습니다!</div>`
-  },
+<div class="success">✅ 모든 항목 확인 후 신청하시면 오류를 예방할 수 있습니다!</div>` },
+
+  { cat:'현황', keys:['현황','신청현황','신청 현황','몇건','몇 건','접수'],
+    answer: () => buildStatusAnswer() },
 ];
 
-// ── 카테고리별 버튼 정의 ──────────────────────────
+// 현황 답변 생성 함수
+function buildStatusAnswer() {
+  const d = STATUS_DATA;
+  const badgeClass = {'결재완료':'done','결재중':'ing','미신청':'none'};
+
+  let rows = d.details.map(r =>
+    `<tr>
+      <td>${r.name}</td>
+      <td>${r.dept}</td>
+      <td>${r.subject}</td>
+      <td>${r.method}</td>
+      <td>${r.date}</td>
+      <td>${r.room}</td>
+      <td><span class="badge ${badgeClass[r.status]||''}">${r.status}</span></td>
+    </tr>`
+  ).join('');
+
+  return `<div class="bubble-tag">📊 이번 학기 사전 신청 현황</div>
+<div class="status-grid">
+  <div class="status-card blue"><div class="s-num">${d.total}</div><div class="s-label">전체 신청</div></div>
+  <div class="status-card teal"><div class="s-num">${d.daemyeon}</div><div class="s-label">대면 보강</div></div>
+  <div class="status-card amber"><div class="s-num">${d.video}</div><div class="s-label">동영상 보강</div></div>
+</div>
+<div class="status-grid" style="margin-top:8px;grid-template-columns:repeat(2,1fr)">
+  <div class="status-card red"><div class="s-num">${d.roomNeeded}</div><div class="s-label">강의실 필요</div></div>
+  <div class="status-card green"><div class="s-num">${d.roomNotNeeded}</div><div class="s-label">강의실 불필요</div></div>
+</div>
+<br><b>신청 상세 내역</b>
+<table class="detail-table">
+  <tr><th>교번</th><th>소속</th><th>과목</th><th>보강방식</th><th>휴강일</th><th>강의실</th><th>결재상태</th></tr>
+  ${rows}
+</table>
+<div class="update-note">🔄 마지막 업데이트: ${d.lastUpdated} · 구글시트 응답 기반 수동 업데이트</div>`;
+}
+
+// 카테고리별 버튼
 const CAT_BTNS = {
   all: [
     {label:'📌 신청 방법', q:'신청방법'},
@@ -337,61 +368,81 @@ const CAT_BTNS = {
     {label:'🔗 런어스 연동', q:'런어스 출결 연동'},
     {label:'📝 체크리스트', q:'체크리스트'},
     {label:'📅 신청 기간', q:'신청 기간'},
-    {label:'🔧 잘못된 신청 수정', q:'잘못된 신청 수정'},
+    {label:'📊 신청 현황', q:'신청 현황'},
   ],
-  신청방법: [
-    {label:'신청 절차', q:'신청방법'},
-    {label:'결재선 지정', q:'결재선 지정'},
-  ],
-  오류: [
-    {label:'저장 오류 해결', q:'저장 오류'},
-    {label:'강의실 중복 오류', q:'강의실 중복'},
-  ],
-  보강방식: [
-    {label:'보강 방식 종류', q:'보강 방식'},
-    {label:'기존 수업시간 보강', q:'대체강사 기존수업시간'},
-    {label:'자율학습기간 보강', q:'자율학습기간'},
-  ],
-  출결: [
-    {label:'수업시수 확인', q:'수업시수 확인'},
-    {label:'런어스 출결 연동', q:'런어스 출결 연동'},
-    {label:'시험 주간 출결', q:'시험 주간 출결'},
-  ],
-  기간수정: [
-    {label:'신청 기간', q:'신청 기간'},
-    {label:'잘못 등록 수정', q:'잘못된 신청 수정'},
-  ],
-  체크리스트: [
-    {label:'📝 사전 체크리스트 전체', q:'체크리스트'},
-  ],
+  신청방법: [{label:'신청 절차', q:'신청방법'},{label:'결재선 지정', q:'결재선 지정'}],
+  오류: [{label:'저장 오류 해결', q:'저장 오류'},{label:'강의실 중복 오류', q:'강의실 중복'}],
+  보강방식: [{label:'보강 방식 종류', q:'보강 방식'},{label:'기존 수업시간 보강', q:'대체강사 기존수업시간'},{label:'자율학습기간 보강', q:'자율학습기간'}],
+  출결: [{label:'수업시수 확인', q:'수업시수 확인'},{label:'런어스 출결 연동', q:'런어스 출결 연동'},{label:'시험 주간 출결', q:'시험 주간 출결'}],
+  기간수정: [{label:'신청 기간', q:'신청 기간'},{label:'잘못 등록 수정', q:'잘못된 신청 수정'}],
+  체크리스트: [{label:'📝 사전 체크리스트 전체', q:'체크리스트'}],
+  현황: [{label:'📊 이번 학기 신청 현황', q:'신청 현황'}],
 };
 
-let currentCat = 'all';
+// 비밀번호 (변경 원하시면 이 값을 수정하세요)
+const ADMIN_PW = "1234";
+let pwUnlocked = false;
+let pendingCatEl = null;
 
-function setCategory(cat) {
-  currentCat = cat;
+function setCategory(cat, el) {
+  if (cat === '현황' && !pwUnlocked) {
+    pendingCatEl = {cat, el};
+    document.getElementById('pwModal').classList.add('show');
+    setTimeout(() => document.getElementById('pwInput').focus(), 100);
+    return;
+  }
   document.querySelectorAll('.cat-tab').forEach(t => t.classList.remove('active'));
-  event.target.classList.add('active');
+  el.classList.add('active');
   renderQuickBtns(cat);
+}
+
+function confirmPw() {
+  const input = document.getElementById('pwInput').value;
+  const errEl = document.getElementById('pwError');
+  const inp = document.getElementById('pwInput');
+  if (input === ADMIN_PW) {
+    pwUnlocked = true;
+    closePwModal();
+    if (pendingCatEl) {
+      setCategory(pendingCatEl.cat, pendingCatEl.el);
+      pendingCatEl = null;
+    }
+  } else {
+    inp.classList.add('error');
+    errEl.textContent = '비밀번호가 올바르지 않습니다.';
+    inp.value = '';
+    setTimeout(() => inp.classList.remove('error'), 400);
+    inp.focus();
+  }
+}
+
+function closePwModal() {
+  document.getElementById('pwModal').classList.remove('show');
+  document.getElementById('pwInput').value = '';
+  document.getElementById('pwError').textContent = '';
+  pendingCatEl = null;
 }
 
 function renderQuickBtns(cat) {
   const btns = CAT_BTNS[cat] || CAT_BTNS.all;
-  const label = cat === 'all' ? '자주 묻는 질문' : '관련 질문';
-  document.getElementById('quickLabel').textContent = label;
+  document.getElementById('quickLabel').textContent = cat === 'all' ? '자주 묻는 질문' : '관련 질문';
   document.getElementById('quickBtns').innerHTML = btns.map(b =>
     `<button class="quick-btn" onclick="quickAsk('${b.q}')">${b.label}</button>`
   ).join('');
 }
 
-function getTime() {
-  return new Date().toLocaleTimeString('ko-KR', {hour:'2-digit', minute:'2-digit'});
-}
+function getTime() { return new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'}); }
 
 function findAnswer(q) {
   const l = q.replace(/\s/g,'').toLowerCase();
   for (const item of QNA) {
-    if (item.keys.some(k => l.includes(k.replace(/\s/g,'').toLowerCase()))) return item;
+    if (item.keys.some(k => l.includes(k.replace(/\s/g,'').toLowerCase()))) {
+      // 현황 관련 질문은 비밀번호 확인 필요
+      if (item.cat === '현황' && !pwUnlocked) {
+        return { answer: `<div class="bubble-tag">🔐 담당자 전용</div>신청 현황은 학사지원팀 담당자만 확인할 수 있습니다.<br><br>상단 <b>📊 신청 현황</b> 탭을 클릭하고 비밀번호를 입력해 주세요.<div class="note">📌 교수님의 개인정보 보호를 위해 접근이 제한되어 있습니다.</div>`, cat:'locked' };
+      }
+      return item;
+    }
   }
   return null;
 }
@@ -403,70 +454,46 @@ function toggleCheck(el) {
 
 function appendMsg(html, type) {
   const area = document.getElementById('chatArea');
-  const row = document.createElement('div');
-  row.className = `msg-row ${type}`;
-  const av = document.createElement('div');
-  av.className = `avatar ${type}`;
-  av.textContent = type === 'bot' ? '🎓' : '👤';
+  const row = document.createElement('div'); row.className = `msg-row ${type}`;
+  const av = document.createElement('div'); av.className = `avatar ${type}`; av.textContent = type==='bot'?'🎓':'👤';
   const wrap = document.createElement('div');
-  const bubble = document.createElement('div');
-  bubble.className = `bubble ${type}`;
-  bubble.innerHTML = html;
-  const time = document.createElement('div');
-  time.className = 'time';
-  time.textContent = getTime();
-  wrap.appendChild(bubble);
-  wrap.appendChild(time);
-  if (type === 'bot') { row.appendChild(av); row.appendChild(wrap); }
-  else { row.appendChild(wrap); row.appendChild(av); }
-  area.appendChild(row);
-  area.scrollTop = area.scrollHeight;
+  const bubble = document.createElement('div'); bubble.className = `bubble ${type}`; bubble.innerHTML = html;
+  const time = document.createElement('div'); time.className = 'time'; time.textContent = getTime();
+  wrap.appendChild(bubble); wrap.appendChild(time);
+  if(type==='bot'){row.appendChild(av);row.appendChild(wrap);}else{row.appendChild(wrap);row.appendChild(av);}
+  area.appendChild(row); area.scrollTop = area.scrollHeight;
 }
 
 function showTyping() {
   const area = document.getElementById('chatArea');
-  const row = document.createElement('div');
-  row.className = 'msg-row'; row.id = 'typingRow';
-  const av = document.createElement('div');
-  av.className = 'avatar bot'; av.textContent = '🎓';
-  const t = document.createElement('div');
-  t.className = 'typing';
-  t.innerHTML = '<span></span><span></span><span></span>';
-  row.appendChild(av); row.appendChild(t);
-  area.appendChild(row); area.scrollTop = area.scrollHeight;
+  const row = document.createElement('div'); row.className='msg-row'; row.id='typingRow';
+  const av = document.createElement('div'); av.className='avatar bot'; av.textContent='🎓';
+  const t = document.createElement('div'); t.className='typing'; t.innerHTML='<span></span><span></span><span></span>';
+  row.appendChild(av); row.appendChild(t); area.appendChild(row); area.scrollTop=area.scrollHeight;
 }
+function removeTyping(){const t=document.getElementById('typingRow');if(t)t.remove();}
 
-function removeTyping() {
-  const t = document.getElementById('typingRow');
-  if (t) t.remove();
-}
-
-let busy = false;
-async function sendMsg(text) {
-  if (busy) return;
-  const inp = document.getElementById('userInput');
-  const q = text || inp.value.trim();
-  if (!q) return;
-  busy = true;
-  document.getElementById('sendBtn').disabled = true;
-  inp.value = ''; inp.style.height = 'auto';
-  appendMsg(q, 'user');
-  showTyping();
-  await new Promise(r => setTimeout(r, 700 + Math.random()*400));
+let busy=false;
+async function sendMsg(text){
+  if(busy)return;
+  const inp=document.getElementById('userInput');
+  const q=text||inp.value.trim(); if(!q)return;
+  busy=true; document.getElementById('sendBtn').disabled=true;
+  inp.value=''; inp.style.height='auto';
+  appendMsg(q,'user'); showTyping();
+  await new Promise(r=>setTimeout(r,700+Math.random()*400));
   removeTyping();
-  const found = findAnswer(q);
-  if (found) {
-    appendMsg(found.answer, 'bot');
+  const found=findAnswer(q);
+  if(found){
+    const ans = typeof found.answer === 'function' ? found.answer() : found.answer;
+    appendMsg(ans,'bot');
   } else {
-    appendMsg(`죄송합니다. 해당 내용을 찾지 못했습니다. 😅<br><br>위 카테고리 탭이나 버튼을 이용하시거나,<br><b>학사지원팀에 직접 문의</b>해 주세요.<div class="note">📞 복잡한 사안은 담당자에게 문의해 주시기 바랍니다.</div>`, 'bot');
+    appendMsg(`죄송합니다. 해당 내용을 찾지 못했습니다. 😅<br><br>위 카테고리 탭이나 버튼을 이용하시거나,<br><b>학사지원팀에 직접 문의</b>해 주세요.<div class="note">📞 복잡한 사안은 담당자에게 문의해 주시기 바랍니다.</div>`,'bot');
   }
-  busy = false;
-  document.getElementById('sendBtn').disabled = false;
+  busy=false; document.getElementById('sendBtn').disabled=false;
 }
 
-function quickAsk(text) { sendMsg(text); }
-
-// 초기 버튼 렌더
+function quickAsk(text){sendMsg(text);}
 renderQuickBtns('all');
 </script>
 </body>
