@@ -141,6 +141,7 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
 <script>
 // ★ Apps Script URL (구글시트 데이터 제공)
 const APPS_URL = 'https://script.google.com/macros/s/AKfycbzcUlQaRrIX98_1Wd0tMcomC3xhfTeddlXvugeBxdHfOBJ9B2GFhfthCU0qX-lclmWc/exec';
+const POST_URL = 'https://script.google.com/macros/s/AKfycbwGLPhpET-LoBv3HD42H2COd0GmqfgIfk6uR084JIXG6-TKDdWZ3b7JPB6y9jHdGzDa/exec';
 
 let DATA = [], cur = null;
 
@@ -363,12 +364,46 @@ function renderContent(tab) {
   }
 }
 
+async function saveChecklist() {
+  if (!cur) return;
+  const btn = event.target.closest('button');
+  btn.disabled = true;
+  btn.innerHTML = '<i class="ti ti-loader"></i> 저장 중...';
+  try {
+    await fetch(POST_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        type: 'checklist',
+        ybno: cur.ybno,
+        subj: cur.subj,
+        ai_analysis: `[문의유형] ${cur.cat}\n[분석내용] ${cur.summary}\n[처리방향] ${cur.action}`,
+        cl_proposal: cur.checklist ? "'보강하지 않는 강의 삭제' 항목을 체크리스트 상단에 강조 표시할 것을 제안합니다." : '해당 없음'
+      })
+    });
+    btn.innerHTML = '<i class="ti ti-check"></i> 저장 완료!';
+    btn.style.background = '#064E3B';
+    btn.style.color = '#34D399';
+    btn.style.borderColor = '#064E3B';
+    setTimeout(() => {
+      btn.disabled = false;
+      btn.innerHTML = '<i class="ti ti-notes"></i> 체크리스트 반영';
+      btn.style = '';
+    }, 3000);
+  } catch(e) {
+    btn.disabled = false;
+    btn.innerHTML = '<i class="ti ti-notes"></i> 체크리스트 반영';
+    alert('저장 중 오류가 발생했습니다.');
+  }
+}
+
 function renderBtns() {
   const b = document.getElementById('btnrow');
   b.innerHTML = cur.canAuto
     ? `<button class="btn btn-p" onclick="alert('✅ 자동 응답 이메일이 발송되었습니다.\\n\\n(시연용)')"><i class="ti ti-send"></i> 자동 응답 발송</button>
        <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
-       <button class="btn btn-ml" onclick="alert('📝 체크리스트 업데이트 제안이 저장되었습니다.\\n\\n(시연용)')"><i class="ti ti-notes"></i> 체크리스트 반영</button>`
+       <button class="btn btn-ml" onclick="saveChecklist()"><i class="ti ti-notes"></i> 체크리스트 반영</button>`
     : `<button class="btn btn-d" onclick="alert('📧 확인 후 연락드리겠습니다 자동 응답이 발송되었습니다.\\n\\n(시연용)')"><i class="ti ti-mail"></i> '확인 후 연락' 발송</button>
        <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
        <button class="btn btn-ml"><i class="ti ti-device-floppy"></i> 파일에 저장</button>`;
