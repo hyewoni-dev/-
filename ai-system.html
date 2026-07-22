@@ -406,7 +406,7 @@ function renderBtns() {
        <button class="btn btn-ml" onclick="saveChecklist()"><i class="ti ti-notes"></i> 체크리스트 반영</button>`
     : `<button class="btn btn-d" onclick="alert('📧 확인 후 연락드리겠습니다 자동 응답이 발송되었습니다.\\n\\n(시연용)')"><i class="ti ti-mail"></i> '확인 후 연락' 발송</button>
        <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
-       <button class="btn btn-ml"><i class="ti ti-device-floppy"></i> 파일에 저장</button>`;
+       <button class="btn btn-ml" onclick="saveChecklist()"><i class="ti ti-notes"></i> 체크리스트 반영</button>`;
 }
 
 // Apps Script에서 JSONP callback이 오면 호출됨
