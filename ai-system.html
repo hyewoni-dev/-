@@ -16,26 +16,19 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
 .badge{background:linear-gradient(135deg,#6D28D9,#2563EB);color:#fff;font-size:10px;font-weight:700;padding:4px 12px;border-radius:20px}
 .refresh-btn{background:none;border:1px solid rgba(255,255,255,.3);color:white;font-size:11px;padding:5px 12px;border-radius:20px;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:5px;transition:all .15s}
 .refresh-btn:hover{background:rgba(255,255,255,.1)}
-.refresh-btn i{font-size:13px}
 .last-update{font-size:10px;color:#475569}
-
-/* 로딩 */
 .loading-screen{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;gap:16px;color:#475569}
 .spinner{width:36px;height:36px;border:3px solid #334155;border-top-color:#2563EB;border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-
 .layout{display:flex;flex:1;overflow:hidden;height:calc(100vh - 66px)}
-
 .left{width:300px;flex-shrink:0;background:#1E293B;border-right:1px solid #334155;overflow-y:auto;display:flex;flex-direction:column}
 .lh{padding:10px 14px;font-size:11px;font-weight:500;color:#64748B;text-transform:uppercase;letter-spacing:.05em;border-bottom:1px solid #334155;display:flex;align-items:center;justify-content:space-between;flex-shrink:0}
 .lh span{background:#334155;color:#94A3B8;font-size:11px;padding:2px 8px;border-radius:10px}
-
-.stat-bar{display:flex;gap:6px;padding:10px 10px;border-bottom:1px solid #334155;flex-shrink:0}
+.stat-bar{display:flex;gap:6px;padding:10px;border-bottom:1px solid #334155;flex-shrink:0}
 .stat{background:#0F172A;border-radius:8px;padding:7px 10px;text-align:center;flex:1}
 .stat-num{font-size:18px;font-weight:700}
 .stat-label{font-size:9px;color:#475569;margin-top:1px}
 .s-total{color:#2563EB}.s-auto{color:#34D399}.s-manual{color:#FB923C}.s-simple{color:#93C5FD}
-
 .item-list{flex:1;overflow-y:auto}
 .item{padding:11px 14px;border-bottom:1px solid #334155;cursor:pointer;transition:background .12s}
 .item:hover{background:#263548}
@@ -50,7 +43,6 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
 .isubj{font-size:12.5px;font-weight:500;color:#F1F5F9;margin-bottom:3px}
 .iq{font-size:11.5px;color:#64748B;line-height:1.4}
 .its{font-size:10px;color:#334155;margin-top:4px}
-
 .right{flex:1;display:flex;flex-direction:column;overflow:hidden;background:#0F1E35}
 .rh{padding:14px 18px;border-bottom:1px solid #334155;background:#1E293B;flex-shrink:0}
 .rt{font-size:14px;font-weight:600;color:#F1F5F9;margin-bottom:4px}
@@ -58,17 +50,12 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
 .sbadge{font-size:10px;font-weight:600;padding:3px 10px;border-radius:10px;margin-left:auto;white-space:nowrap}
 .sb-ok{background:#064E3B;color:#34D399}
 .sb-warn{background:#7C2D12;color:#FB923C}
-
 .tabs{display:flex;border-bottom:1px solid #334155;background:#1E293B;flex-shrink:0}
 .tab{padding:10px 15px;font-size:12px;cursor:pointer;color:#64748B;border-bottom:2px solid transparent;transition:all .12s;display:flex;align-items:center;gap:5px}
 .tab.on{color:#2563EB;border-bottom-color:#2563EB;font-weight:500}
-.tab i{font-size:14px}
-
 .cont{flex:1;overflow-y:auto;padding:16px}
-
 .abox{background:#0F172A;border:1px solid #2563EB;border-radius:10px;padding:14px;margin-bottom:12px}
 .abox-h{display:flex;align-items:center;gap:8px;margin-bottom:9px;font-weight:500;color:#93C5FD;font-size:13px}
-.abox-h i{font-size:16px}
 .abox-body{font-size:12.5px;color:#CBD5E1;line-height:1.7}
 .abox-body b{color:#F1F5F9}
 .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
@@ -76,42 +63,30 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
 .tg-b{background:#1E3A5F;color:#93C5FD}
 .tg-g{background:#064E3B;color:#34D399}
 .tg-r{background:#7C2D12;color:#FB923C}
-
 .clbox{background:#0F172A;border:1px solid #D97706;border-radius:10px;padding:14px;margin-bottom:12px}
 .clbox-h{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:500;color:#FCD34D;font-size:13px}
-
 .infobox{background:#1E293B;border:1px solid #334155;border-radius:10px;padding:14px;margin-bottom:12px}
 .infobox-h{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-weight:500;color:#94A3B8;font-size:13px}
-
 .ebox{background:#1E293B;border:1px solid #334155;border-radius:10px;overflow:hidden;margin-bottom:12px}
 .ebox-h{background:#0F172A;padding:9px 13px;border-bottom:1px solid #334155;display:flex;align-items:center;gap:8px;font-size:12px;font-weight:500;color:#94A3B8}
 .ebox-b{padding:14px;font-size:12.5px;color:#CBD5E1;line-height:1.8;white-space:pre-line}
-
 .igrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
 .icard{background:#1E293B;border:1px solid #334155;border-radius:8px;padding:9px 11px}
 .il{font-size:10px;color:#475569;margin-bottom:2px}
 .iv{font-size:12.5px;font-weight:500;color:#F1F5F9}
-
 .log{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid #1E293B;font-size:12px}
 .lt{color:#334155;flex-shrink:0;width:55px}
 .lm{color:#64748B}
 .lm b{color:#CBD5E1}
-
 .btnrow{padding:11px 16px;border-top:1px solid #334155;background:#1E293B;display:flex;gap:8px;flex-shrink:0}
 .btn{padding:7px 14px;border-radius:8px;font-size:12px;font-weight:500;font-family:inherit;cursor:pointer;border:1px solid #334155;background:#263548;color:#CBD5E1;transition:all .12s;display:flex;align-items:center;gap:5px}
-.btn:hover{background:#334155;color:#F1F5F9}
-.btn i{font-size:13px}
+.btn:hover{background:#334155}
 .btn-p{background:#2563EB;color:#fff;border-color:#2563EB}
 .btn-p:hover{opacity:.9}
 .btn-d{background:#7C2D12;color:#FB923C;border-color:#7C2D12}
 .btn-ml{margin-left:auto}
-
 .empty{text-align:center;padding:60px 20px;color:#334155}
 .empty i{font-size:48px;margin-bottom:14px;display:block}
-.empty p{font-size:14px;margin-bottom:5px}
-.empty small{font-size:12px}
-
-.new-badge{background:#6D28D9;color:white;font-size:9px;font-weight:700;padding:1px 6px;border-radius:8px;margin-left:4px}
 </style>
 </head>
 <body>
@@ -120,23 +95,23 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
   <div class="top-icon">🤖</div>
   <div>
     <h1>휴보강 AI 문의처리 시스템</h1>
-    <p>연세대학교 학사지원팀 · 구글폼 응답 실시간 연동</p>
+    <p>연세대학교 학사지원팀 · 구글시트 실시간 연동</p>
   </div>
   <div class="top-right">
     <span class="last-update" id="lastUpdate">마지막 업데이트: -</span>
     <button class="refresh-btn" onclick="loadData()"><i class="ti ti-refresh"></i> 새로고침</button>
-    <span class="badge">실시간 연동</span>
+    <span class="badge">구글시트 실시간 연동</span>
   </div>
 </div>
 
-<div id="loadingScreen" class="loading-screen" style="display:flex">
+<div id="loadingScreen" class="loading-screen">
   <div class="spinner"></div>
   <div style="font-size:14px">구글시트에서 응답 데이터를 불러오는 중...</div>
 </div>
 
 <div class="layout" id="mainLayout" style="display:none">
   <div class="left">
-    <div class="stat-bar" id="statBar">
+    <div class="stat-bar">
       <div class="stat"><div class="stat-num s-total" id="st-total">0</div><div class="stat-label">전체</div></div>
       <div class="stat"><div class="stat-num s-auto" id="st-auto">0</div><div class="stat-label">자동응답</div></div>
       <div class="stat"><div class="stat-num s-manual" id="st-manual">0</div><div class="stat-label">담당자개입</div></div>
@@ -145,7 +120,6 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
     <div class="lh">구글폼 응답 목록 <span id="totalBadge">0건</span></div>
     <div class="item-list" id="list"></div>
   </div>
-
   <div class="right">
     <div class="rh" id="rh">
       <div class="rt" style="color:#334155">문의를 선택해 주세요</div>
@@ -158,205 +132,177 @@ body{font-family:'Noto Sans KR',-apple-system,sans-serif;background:#0F172A;colo
       <div class="tab" onclick="setTab('log',this)"><i class="ti ti-list"></i> 처리 로그</div>
     </div>
     <div class="cont" id="cont">
-      <div class="empty">
-        <i class="ti ti-robot"></i>
-        <p>AI 문의처리 시스템</p>
-        <small>구글폼 응답을 AI가 자동 분류하고<br>이메일 초안을 생성합니다</small>
-      </div>
+      <div class="empty"><i class="ti ti-robot"></i><p>AI 문의처리 시스템</p><small>구글폼 응답을 AI가 자동 분류하고<br>이메일 초안을 생성합니다</small></div>
     </div>
     <div class="btnrow" id="btnrow" style="display:none"></div>
   </div>
 </div>
 
 <script>
-// ── 구글시트 CSV URL ──────────────────────────────
-const SHEET_URL = 'https://docs.google.com/spreadsheets/d/1Uf_XdwYT57EzKI5WV6ZEEYG2eUfmmNs56znrjep84J4/export?format=csv&gid=954983432';
+// ★ Apps Script URL (구글시트 데이터 제공)
+const APPS_URL = 'https://script.google.com/macros/s/AKfycbzcUlQaRrIX98_1Wd0tMcomC3xhfTeddlXvugeBxdHfOBJ9B2GFhfthCU0qX-lclmWc/exec';
 
-let DATA = [];
-let cur = null;
+let DATA = [], cur = null;
 
 // ── AI 분석 엔진 ──────────────────────────────────
-function analyzeInquiry(row) {
-  const q = row.q || '';
-  const docno = row.docno || '';
-  const method = row.method || '';
-  const mdate = row.mdate || '';
-  const hdate = row.hdate || '';
+function analyze(row) {
+  const q = (row.q||'').replace(/\s/g,'').toLowerCase();
+  const docno = row.docno||'';
+  const mdate = row.mdate||'';
 
-  // 담당자 개입 필요 케이스
-  if (docno) return {
-    type:'manual', typeL:'담당자 개입 필요', cat:'결재완료 후 수정',
+  if (docno) return {type:'manual',typeL:'담당자 개입 필요',cat:'결재완료 후 수정',
     summary:`결재번호(${docno})가 확인된 결재 완료 건입니다. 학사정보팀 수업담당자 개입이 필요합니다.`,
-    action:"'확인 후 연락' 자동 발송 → 학사정보팀 삭제 요청", canAuto:false
-  };
+    action:"'확인 후 연락' 자동 발송 → 학사정보팀 삭제 요청",canAuto:false};
 
-  // 기간 초과 감지 (11월 15일 기말고사 기준)
-  if (mdate && mdate.includes('11') && (mdate.includes('16')||mdate.includes('17')||mdate.includes('18')||mdate.includes('19')||mdate.includes('20')||mdate.includes('21')||mdate.includes('22')||mdate.includes('23')||mdate.includes('24')||mdate.includes('25')||mdate.includes('26')||mdate.includes('27')||mdate.includes('28')||mdate.includes('29')||mdate.includes('30'))) return {
-    type:'manual', typeL:'담당자 개입 필요', cat:'신청 기간 초과',
+  // 기간 초과 (11월 16일 이후)
+  if (/11월?\s*(1[6-9]|2[0-9]|30)/.test(mdate) || /2026[.-]11[.-](1[6-9]|2[0-9])/.test(mdate)) return {
+    type:'manual',typeL:'담당자 개입 필요',cat:'신청 기간 초과',
     summary:'보강 예정일이 기말고사 종료일 이후입니다. 예외 처리 여부 확인이 필요합니다.',
-    action:"'확인 후 연락' 자동 발송 → 담당자 검토", canAuto:false
-  };
+    action:"'확인 후 연락' 자동 발송 → 담당자 검토",canAuto:false};
 
-  if (!q) return {
-    type:'simple', typeL:'단순 신청', cat:'신청 접수',
+  if (!row.q) return {type:'simple',typeL:'단순 신청',cat:'신청 접수',
     summary:'문의 없는 단순 사전 신청입니다. 강의실 배정 확인 후 접수 처리하면 됩니다.',
-    action:'강의실 중복 여부 확인 후 접수 확인 안내', canAuto:true
-  };
+    action:'강의실 중복 여부 확인 후 접수 확인 안내',canAuto:true};
 
-  const ql = q.replace(/\s/g,'').toLowerCase();
-
-  if (ql.includes('강의실') && (ql.includes('겹') || ql.includes('중복'))) return {
-    type:'manual', typeL:'담당자 개입 필요', cat:'강의실 중복',
+  if (q.includes('강의실')&&(q.includes('겹')||q.includes('중복'))) return {
+    type:'manual',typeL:'담당자 개입 필요',cat:'강의실 중복',
     summary:'강의실 중복 문제는 공간관리시스템에서 빈 강의실을 직접 확인해야 합니다.',
-    action:"'확인 후 연락' 자동 발송 → 공간관리시스템 확인", canAuto:false
-  };
-  if (ql.includes('저장') || ql.includes('입력값')) return {
-    type:'auto', typeL:'자동 응답 가능', cat:'저장 오류',
-    summary:"'입력값 없음' 오류는 보강하지 않을 강의 미삭제가 원인입니다.", canAuto:true,
-    action:'저장 오류 해결 방법 자동 안내', checklist:true
-  };
-  if (ql.includes('zoom') || ql.includes('줌') || ql.includes('실시간') || ql.includes('온라인') || ql.includes('방식')) return {
-    type:'auto', typeL:'자동 응답 가능', cat:'보강 방식 문의',
+    action:"'확인 후 연락' 자동 발송 → 공간관리시스템 확인",canAuto:false};
+  if (q.includes('저장')||q.includes('입력값')) return {
+    type:'auto',typeL:'자동 응답 가능',cat:'저장 오류',
+    summary:"'입력값 없음' 오류는 보강하지 않을 강의 미삭제가 원인입니다.",
+    action:'저장 오류 해결 방법 자동 안내',canAuto:true,checklist:true};
+  if (q.includes('zoom')||q.includes('줌')||q.includes('실시간')||q.includes('온라인')||q.includes('방식')) return {
+    type:'auto',typeL:'자동 응답 가능',cat:'보강 방식 문의',
     summary:'보강 방식 문의입니다. 실시간 온라인은 기존 수업시간과 다른 시간에 하면 가능합니다.',
-    action:'보강 방식 4가지 안내 자동 발송', canAuto:true
-  };
-  if (ql.includes('런어스') || ql.includes('learnus') || ql.includes('연동') || ql.includes('버튼')) return {
-    type:'auto', typeL:'자동 응답 가능', cat:'런어스 출결 연동',
-    summary:'런어스 콘텐츠 등록 또는 연동 버튼 관련 문의입니다. 자동 응답이 가능합니다.',
-    action:'런어스 출결 연동 방법 자동 안내', canAuto:true
-  };
-  if (ql.includes('동일') || ql.includes('같은시간') || ql.includes('안됩') || ql.includes('안돼')) return {
-    type:'auto', typeL:'자동 응답 가능', cat:'신청 불가 케이스',
-    summary:'기존 수업시간과 동일한 시간에 대면 보강은 신청 불가입니다. 출결 체크로 대체 가능합니다.',
-    action:'동일 시간 신청 불가 사유 및 출결 체크 안내', canAuto:true
-  };
-  if (ql.includes('기간') || ql.includes('언제') || ql.includes('기말')) return {
-    type:'auto', typeL:'자동 응답 가능', cat:'신청 기간 문의',
-    summary:'신청 기간 관련 문의입니다. 기말고사 마지막 날까지 신청 가능합니다.',
-    action:'신청 기간 안내 자동 발송', canAuto:true
-  };
-  if (ql.includes('수정') || ql.includes('잘못') || ql.includes('결재')) return {
-    type:'manual', typeL:'담당자 개입 필요', cat:'결재완료 후 수정',
+    action:'보강 방식 4가지 안내 자동 발송',canAuto:true};
+  if (q.includes('런어스')||q.includes('learnus')||q.includes('연동')||q.includes('버튼')) return {
+    type:'auto',typeL:'자동 응답 가능',cat:'런어스 출결 연동',
+    summary:'런어스 콘텐츠 등록 또는 연동 버튼 관련 문의입니다.',
+    action:'런어스 출결 연동 방법 자동 안내',canAuto:true};
+  if (q.includes('동일')||q.includes('같은시간')||q.includes('안됩')||q.includes('안돼')) return {
+    type:'auto',typeL:'자동 응답 가능',cat:'신청 불가 케이스',
+    summary:'기존 수업시간과 동일한 시간에 대면 보강은 신청 불가입니다.',
+    action:'동일 시간 신청 불가 사유 및 출결 체크 안내',canAuto:true};
+  if (q.includes('수정')||q.includes('잘못')||q.includes('결재')) return {
+    type:'manual',typeL:'담당자 개입 필요',cat:'결재완료 후 수정',
     summary:'결재 완료 후 수정 요청입니다. 학사정보팀 수업담당자 개입이 필요합니다.',
-    action:"'확인 후 연락' 자동 발송 → 학사정보팀 삭제 요청", canAuto:false
-  };
+    action:"'확인 후 연락' 자동 발송 → 학사정보팀 삭제 요청",canAuto:false};
 
-  return {
-    type:'manual', typeL:'담당자 개입 필요', cat:'기타 문의',
+  return {type:'manual',typeL:'담당자 개입 필요',cat:'기타 문의',
     summary:'자동 분류가 어려운 문의입니다. 담당자가 직접 확인해야 합니다.',
-    action:"'확인 후 연락' 자동 발송 → 담당자 검토", canAuto:false
-  };
+    action:"'확인 후 연락' 자동 발송 → 담당자 검토",canAuto:false};
 }
 
-// ── 이메일 초안 생성 ──────────────────────────────
-function generateEmail(row, analysis) {
-  const name = row.ybno;
-  const subj = row.subj;
-  const greeting = `안녕하세요, ${name} 교수님.\n\n학사지원팀입니다. ${subj} 휴보강 사전 신청을 주셔서 감사합니다.\n\n`;
-  const closing = `\n연세대학교 학사지원팀 드림`;
-
-  const templates = {
-    '저장 오류': `${greeting}문의하신 '입력값 없음' 오류 해결 방법을 안내드립니다.\n\n▶ 저장 오류 해결 방법\n이 오류는 휴강대상강좌생성 후 보강하지 않을 강의를 삭제하지 않은 경우 발생합니다.\n\n1. 보강 계획이 없는 강의의 왼쪽 체크박스 선택\n2. [삭제] 버튼을 클릭하여 목록에서 제거\n3. 남은 강의에만 보강정보 입력 후 저장\n\n위 방법으로 해결되지 않으시면 다시 연락 주세요.${closing}`,
-    '보강 방식 문의': `${greeting}문의하신 보강 방식에 대해 안내드립니다.\n\n▶ 허용되는 보강 형태 4가지\n① 대면 보강 — 기존 수업시간과 다른 일시로 설정\n② 동영상(중복수강허용) — 런어스 콘텐츠 등록\n③ 동영상(중복수강불가) — 런어스 등록 + 강의실 지정\n④ 실시간 온라인(Zoom 등) — 기존 수업시간과 다른 일시로 설정\n\n※ 기존 수업시간과 동일한 시간에 실시간 온라인 보강은 불가합니다.${closing}`,
-    '런어스 출결 연동': `${greeting}문의하신 런어스 콘텐츠 등록 및 연동 방법을 안내드립니다.\n\n▶ 런어스 출결 연동 방법\n1. 런어스(ys.learnus.org) 접속 → 강의실 홈 → [온라인출석부] 클릭\n2. 주차별 출결값 확인\n3. 전자출결시스템(ysrollbook.yonsei.ac.kr) 접속 → 해당 과목 클릭\n4. 보강 주차 선택 후 [런어스연동] 버튼 클릭\n\n※ [런어스연동] 버튼은 포털에서 결재 완료 + 동영상 콘텐츠 등록 시에만 표시됩니다.${closing}`,
-    '신청 불가 케이스': `${greeting}문의하신 동일 시간 보강 신청 불가 사유를 안내드립니다.\n\n기존 수업시간과 동일한 요일·시간에 대면 보강을 등록하면 시스템에서 중복으로 처리되어 신청이 불가합니다.\n\n이 경우 별도로 휴보강 신청을 하지 않고, 해당 수업일에 출결만 정상 체크하시면 수업시수로 인정됩니다.\n\n※ 동영상 보강만 기존 수업시간과 동일하게 입력이 가능합니다.${closing}`,
-    '신청 기간 문의': `${greeting}신청 기간에 대해 안내드립니다.\n\n휴보강 등록은 해당 학기 기말고사 마지막 날까지 가능합니다.\n기간이 지나면 시스템에서 신청 자체가 불가합니다.\n\n반드시 기말고사 전에 신청 및 결재를 완료해 주시기 바랍니다.${closing}`,
-    '강의실 중복': `${greeting}문의하신 강의실 중복 문제에 대해 확인 후 연락드리겠습니다.\n\n공간관리시스템에서 해당 시간 사용 가능한 강의실을 확인하여 안내드리겠습니다.\n\n불편을 드려 죄송합니다.${closing}`,
-    '결재완료 후 수정': `${greeting}결재 완료된 건의 수정 요청을 확인하였습니다.\n담당자가 확인 후 처리 결과를 안내드리겠습니다.\n\n※ 결재 완료 후 수정은 학사정보팀 수업담당자를 통해 처리됩니다.${closing}`,
-    '신청 기간 초과': `${greeting}보강 예정일이 기말고사 종료일 이후로, 원칙상 신청 기간을 초과합니다.\n담당자가 처리 가능 여부를 확인 후 안내드리겠습니다.${closing}`,
-    '기타 문의': `${greeting}문의하신 내용을 확인하였습니다.\n담당자가 검토 후 연락드리겠습니다.${closing}`,
+function genEmail(row, a) {
+  const g = `안녕하세요, ${row.ybno} 교수님.\n\n학사지원팀입니다. ${row.subj} 휴보강 사전 신청을 주셔서 감사합니다.\n\n`;
+  const c = `\n\n연세대학교 학사지원팀 드림`;
+  const t = {
+    '저장 오류': g+'문의하신 \'입력값 없음\' 오류 해결 방법을 안내드립니다.\n\n▶ 저장 오류 해결 방법\n이 오류는 휴강대상강좌생성 후 보강하지 않을 강의를 삭제하지 않은 경우 발생합니다.\n\n1. 보강 계획이 없는 강의의 왼쪽 체크박스 선택\n2. [삭제] 버튼을 클릭하여 목록에서 제거\n3. 남은 강의에만 보강정보 입력 후 저장'+c,
+    '보강 방식 문의': g+'문의하신 보강 방식에 대해 안내드립니다.\n\n▶ 허용되는 보강 형태 4가지\n① 대면 보강 — 기존 수업시간과 다른 일시로 설정\n② 동영상(중복수강허용) — 런어스 콘텐츠 등록\n③ 동영상(중복수강불가) — 런어스 등록 + 강의실 지정\n④ 실시간 온라인(Zoom 등) — 기존 수업시간과 다른 일시로 설정\n\n※ 기존 수업시간과 동일한 시간에 실시간 온라인 보강은 불가합니다.'+c,
+    '런어스 출결 연동': g+'문의하신 런어스 연동 방법을 안내드립니다.\n\n▶ 런어스 출결 연동 방법\n1. 런어스(ys.learnus.org) → 강의실 홈 → [온라인출석부]\n2. 전자출결시스템(ysrollbook.yonsei.ac.kr) → 해당 과목\n3. 보강 주차 선택 후 [런어스연동] 버튼 클릭\n\n※ 버튼은 포털 결재 완료 + 동영상 콘텐츠 등록 시에만 표시됩니다.'+c,
+    '신청 불가 케이스': g+'기존 수업시간과 동일한 요일·시간에 대면 보강은 신청이 불가합니다.\n\n해당 수업일에 출결만 정상 체크하시면 수업시수로 인정됩니다.\n\n※ 동영상 보강만 기존 수업시간과 동일하게 입력이 가능합니다.'+c,
+    '강의실 중복': g+'문의하신 강의실 중복 문제에 대해 확인 후 연락드리겠습니다.\n\n공간관리시스템에서 사용 가능한 강의실을 확인하여 안내드리겠습니다.'+c,
+    '결재완료 후 수정': g+`결재 완료된 건${row.docno?'(결재번호: '+row.docno+')':''} 의 수정 요청을 확인하였습니다.\n담당자가 확인 후 처리 결과를 안내드리겠습니다.\n\n※ 결재 완료 후 수정은 학사정보팀 수업담당자를 통해 처리됩니다.`+c,
+    '신청 기간 초과': g+'보강 예정일이 기말고사 종료일 이후로, 원칙상 신청 기간을 초과합니다.\n담당자가 처리 가능 여부를 확인 후 안내드리겠습니다.'+c,
+    '기타 문의': g+'문의하신 내용을 확인하였습니다.\n담당자가 검토 후 연락드리겠습니다.'+c,
   };
-
-  return templates[analysis.cat] || '';
-}
-
-// ── CSV 파싱 ──────────────────────────────────────
-function parseCSV(text) {
-  const lines = text.trim().split('\n');
-  const rows = [];
-  for (let i = 1; i < lines.length; i++) {
-    const cols = lines[i].split(',').map(c => c.replace(/^"|"$/g, '').trim());
-    if (!cols[0] || cols[0].length < 5) continue; // 타임스탬프 없으면 스킵
-    const row = {
-      id: i,
-      ts: cols[0] || '',
-      ybno: cols[1] || '',
-      dept: cols[2] || '',
-      hdate: cols[3] || '',
-      subj: cols[4] || '',
-      method: cols[5] || '',
-      mdate: cols[6] || '',
-      room: cols[7] || '',
-      docno: cols[8] || '',
-      q: cols[9] || '',
-    };
-    const analysis = analyzeInquiry(row);
-    const email = generateEmail(row, analysis);
-    rows.push({...row, ...analysis, email,
-      logs:[
-        {t:row.ts.slice(-8,row.ts.length), m:`<b>구글폼 응답 수신</b> — ${row.ybno} / ${row.subj}`},
-        {t:'자동', m:`<b>AI 분석 완료</b> — ${analysis.cat}로 분류`},
-        {t:'자동', m:analysis.canAuto ? '<b>자동 응답 초안 생성 완료</b>' : "<b>'확인 후 연락' 자동 응답 초안 생성</b>"},
-      ]
-    });
-  }
-  return rows;
+  return t[a.cat]||'';
 }
 
 // ── 데이터 로드 ────────────────────────────────────
-async function loadData() {
+function loadData() {
   document.getElementById('loadingScreen').style.display = 'flex';
   document.getElementById('mainLayout').style.display = 'none';
 
-  try {
-    const res = await fetch(SHEET_URL + '&t=' + Date.now());
-    const text = await res.text();
-    DATA = parseCSV(text);
+  // 기존 JSONP 스크립트 제거
+  const old = document.getElementById('_gs');
+  if (old) old.remove();
 
-    // 통계
-    const total = DATA.length;
-    const auto = DATA.filter(d=>d.type==='auto').length;
-    const manual = DATA.filter(d=>d.type==='manual').length;
-    const simple = DATA.filter(d=>d.type==='simple').length;
+  // 타임아웃 10초
+  window._loadTimer = setTimeout(() => showError(), 10000);
 
-    document.getElementById('st-total').textContent = total;
-    document.getElementById('st-auto').textContent = auto;
-    document.getElementById('st-manual').textContent = manual;
-    document.getElementById('st-simple').textContent = simple;
-    document.getElementById('totalBadge').textContent = total + '건';
-    document.getElementById('lastUpdate').textContent = '마지막 업데이트: ' + new Date().toLocaleTimeString('ko-KR');
+  // JSONP 방식으로 호출
+  window._onData = function(json) {
+    clearTimeout(window._loadTimer);
+    try {
+      DATA = [];
+      const rows = Array.isArray(json) ? json : [];
+      rows.forEach((cols, i) => {
+        const ts = String(cols[0]||'');
+        if (ts.length < 5) return;
+        const row = {
+          id: i+1,
+          ts, ybno: String(cols[1]||''), dept: String(cols[2]||''),
+          hdate: String(cols[3]||''), subj: String(cols[4]||''),
+          method: String(cols[5]||''), mdate: String(cols[6]||''),
+          room: String(cols[7]||''), docno: String(cols[8]||''),
+          q: String(cols[9]||''),
+        };
+        const a = analyze(row);
+        const email = genEmail(row, a);
+        DATA.push({...row, ...a, email,
+          logs:[
+            {t:'수신', m:`<b>구글폼 응답 수신</b> — ${row.ybno} / ${row.subj}`},
+            {t:'자동', m:`<b>AI 분석 완료</b> — ${a.cat}로 분류`},
+            {t:'자동', m: a.canAuto ? '<b>자동 응답 초안 생성 완료</b>' : "<b>'확인 후 연락' 자동 응답 초안 생성</b>"},
+          ]
+        });
+      });
+      updateUI();
+    } catch(e) { showError(); }
+  };
 
-    renderList();
-
-    document.getElementById('loadingScreen').style.display = 'none';
-    document.getElementById('mainLayout').style.display = 'flex';
-
-  } catch(e) {
-    document.getElementById('loadingScreen').innerHTML = `
-      <div style="font-size:32px;margin-bottom:12px">⚠️</div>
-      <div style="font-size:14px;color:#FB923C">데이터를 불러오지 못했습니다.</div>
-      <div style="font-size:12px;color:#475569;margin-top:6px">구글시트 공유 설정을 확인해 주세요.</div>
-      <button onclick="loadData()" style="margin-top:16px;padding:8px 20px;background:#2563EB;color:white;border:none;border-radius:8px;cursor:pointer;font-size:13px">다시 시도</button>`;
-  }
+  const s = document.createElement('script');
+  s.id = '_gs';
+  s.src = APPS_URL + '?callback=_onData&t=' + Date.now();
+  s.onerror = () => { clearTimeout(window._loadTimer); showError(); };
+  document.head.appendChild(s);
 }
 
-const tc = {auto:'b-auto', manual:'b-manual', simple:'b-simple'};
+function showError() {
+  document.getElementById('loadingScreen').innerHTML = `
+    <div style="font-size:32px;margin-bottom:12px">⚠️</div>
+    <div style="font-size:14px;color:#FB923C">데이터를 불러오지 못했습니다.</div>
+    <div style="font-size:12px;color:#475569;margin-top:8px;line-height:1.8;text-align:center">
+      인터넷 연결 또는 Apps Script 배포 설정을 확인해 주세요.
+    </div>
+    <button onclick="loadData()" style="margin-top:16px;padding:8px 20px;background:#2563EB;color:white;border:none;border-radius:8px;cursor:pointer;font-size:13px">다시 시도</button>`;
+}
+
+function updateUI() {
+  const total = DATA.length;
+  const auto = DATA.filter(d=>d.type==='auto').length;
+  const manual = DATA.filter(d=>d.type==='manual').length;
+  const simple = DATA.filter(d=>d.type==='simple').length;
+  document.getElementById('st-total').textContent = total;
+  document.getElementById('st-auto').textContent = auto;
+  document.getElementById('st-manual').textContent = manual;
+  document.getElementById('st-simple').textContent = simple;
+  document.getElementById('totalBadge').textContent = total+'건';
+  document.getElementById('lastUpdate').textContent = '업데이트: '+new Date().toLocaleTimeString('ko-KR');
+  renderList();
+  document.getElementById('loadingScreen').style.display = 'none';
+  document.getElementById('mainLayout').style.display = 'flex';
+}
+
+const tc = {auto:'b-auto',manual:'b-manual',simple:'b-simple'};
 
 function renderList() {
-  document.getElementById('list').innerHTML = DATA.map(d => `
+  document.getElementById('list').innerHTML = DATA.map(d=>`
     <div class="item" id="item${d.id}" onclick="sel(${d.id})">
       <div class="ih"><span class="ib ${tc[d.type]}">${d.typeL}</span></div>
       <div class="iid">${d.ybno} <span class="idept">· ${d.dept}</span></div>
       <div class="isubj">${d.subj}</div>
-      <div class="iq">${d.q || '(문의 없음 — 단순 신청)'}</div>
+      <div class="iq">${d.q||'(문의 없음 — 단순 신청)'}</div>
       <div class="its">${d.ts}</div>
     </div>`).join('');
 }
 
 function sel(id) {
-  cur = DATA.find(d => d.id === id);
-  document.querySelectorAll('.item').forEach(el => el.classList.remove('on'));
-  document.getElementById('item' + id).classList.add('on');
+  cur = DATA.find(d=>d.id===id);
+  document.querySelectorAll('.item').forEach(el=>el.classList.remove('on'));
+  document.getElementById('item'+id).classList.add('on');
   const sb = cur.canAuto
     ? '<span class="sbadge sb-ok">✅ 자동 응답 가능</span>'
     : '<span class="sbadge sb-warn">⚠️ 담당자 개입 필요</span>';
@@ -365,18 +311,16 @@ function sel(id) {
     <div class="rm">
       <span>📅 휴강: ${cur.hdate}</span>
       <span>🔄 보강: ${cur.mdate}</span>
-      <span>📌 ${cur.cat}</span>
-      ${sb}
-    </div>`;
+      <span>📌 ${cur.cat}</span>${sb}</div>`;
   document.getElementById('tabs').style.display = 'flex';
   document.getElementById('btnrow').style.display = 'flex';
-  document.querySelectorAll('.tab').forEach((t,i) => { t.classList.remove('on'); if(i===0) t.classList.add('on'); });
+  document.querySelectorAll('.tab').forEach((t,i)=>{t.classList.remove('on');if(i===0)t.classList.add('on');});
   renderContent('ai');
   renderBtns();
 }
 
-function setTab(tab, el) {
-  document.querySelectorAll('.tab').forEach(t => t.classList.remove('on'));
+function setTab(tab,el) {
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
   el.classList.add('on');
   renderContent(tab);
 }
@@ -384,84 +328,68 @@ function setTab(tab, el) {
 function renderContent(tab) {
   if (!cur) return;
   const c = document.getElementById('cont');
-  if (tab === 'ai') {
+  if (tab==='ai') {
     const docTag = cur.docno ? `<span class="tag tg-r">🔴 결재번호: ${cur.docno}</span>` : '';
-    const clBox = cur.checklist ? `
-      <div class="clbox">
-        <div class="clbox-h"><i class="ti ti-notes"></i> 체크리스트 업데이트 제안</div>
-        <div style="font-size:12.5px;color:#CBD5E1;line-height:1.6">이번 문의를 바탕으로 '보강하지 않는 강의 삭제' 항목을 체크리스트 상단에 강조 표시할 것을 제안합니다.</div>
-      </div>` : '';
+    const clBox = cur.checklist ? `<div class="clbox"><div class="clbox-h"><i class="ti ti-notes"></i> 체크리스트 업데이트 제안</div><div style="font-size:12.5px;color:#CBD5E1;line-height:1.6">'보강하지 않는 강의 삭제' 항목을 체크리스트 상단에 강조 표시할 것을 제안합니다.</div></div>` : '';
     c.innerHTML = `
-      <div class="abox">
-        <div class="abox-h"><i class="ti ti-robot"></i> Claude AI 분석 결과</div>
-        <div class="abox-body">
-          <b>문의 유형:</b> ${cur.cat}<br>
-          <b>분석 내용:</b> ${cur.summary}<br>
-          <b>처리 방향:</b> ${cur.action}
-        </div>
-        <div class="tags">
-          <span class="tag tg-b">${cur.cat}</span>
-          ${cur.canAuto ? '<span class="tag tg-g">✅ 자동 응답 가능</span>' : '<span class="tag tg-r">⚠️ 담당자 개입 필요</span>'}
-          ${docTag}
-        </div>
-      </div>
-      ${clBox}
-      <div class="infobox">
-        <div class="infobox-h"><i class="ti ti-info-circle"></i> 신청 요약</div>
+      <div class="abox"><div class="abox-h"><i class="ti ti-robot"></i> Claude AI 분석 결과</div>
+        <div class="abox-body"><b>문의 유형:</b> ${cur.cat}<br><b>분석 내용:</b> ${cur.summary}<br><b>처리 방향:</b> ${cur.action}</div>
+        <div class="tags"><span class="tag tg-b">${cur.cat}</span>${cur.canAuto?'<span class="tag tg-g">✅ 자동 응답 가능</span>':'<span class="tag tg-r">⚠️ 담당자 개입 필요</span>'}${docTag}</div>
+      </div>${clBox}
+      <div class="infobox"><div class="infobox-h"><i class="ti ti-info-circle"></i> 신청 요약</div>
         <div style="font-size:12px;color:#475569;line-height:1.7">
           교번: ${cur.ybno} | 과목: ${cur.subj} | 휴강: ${cur.hdate}<br>
           보강방식: ${cur.method} | 보강예정: ${cur.mdate} | 강의실: ${cur.room}
-          ${cur.q ? '<br>문의: ' + cur.q : ''}
+          ${cur.q?'<br>문의: '+cur.q:''}
         </div>
       </div>`;
-  } else if (tab === 'email') {
-    if (cur.email) {
-      c.innerHTML = `
-        <div class="ebox">
-          <div class="ebox-h">
-            <i class="ti ti-mail"></i> AI 생성 자동 응답 이메일
-            <span class="sbadge ${cur.canAuto ? 'sb-ok' : 'sb-warn'}" style="margin-left:auto">${cur.canAuto ? '자동 발송 가능' : '확인 후 발송'}</span>
-          </div>
-          <div class="ebox-b">${cur.email}</div>
-        </div>`;
-    } else {
-      c.innerHTML = `<div style="text-align:center;padding:40px;color:#475569">단순 신청 접수 건입니다.<br>별도 이메일 응답 없이 접수 확인 처리합니다.</div>`;
-    }
-  } else if (tab === 'info') {
-    c.innerHTML = `
-      <div class="igrid">
-        <div class="icard"><div class="il">교번</div><div class="iv">${cur.ybno}</div></div>
-        <div class="icard"><div class="il">소속 단과대학</div><div class="iv">${cur.dept}</div></div>
-        <div class="icard"><div class="il">과목명</div><div class="iv">${cur.subj}</div></div>
-        <div class="icard"><div class="il">휴강 일자</div><div class="iv">${cur.hdate}</div></div>
-        <div class="icard"><div class="il">보강 방식</div><div class="iv">${cur.method}</div></div>
-        <div class="icard"><div class="il">보강 예정일</div><div class="iv">${cur.mdate}</div></div>
-        <div class="icard"><div class="il">강의실 필요 여부</div><div class="iv">${cur.room}</div></div>
-        <div class="icard"><div class="il">결재번호</div><div class="iv">${cur.docno || '—'}</div></div>
-      </div>
-      ${cur.q ? `<div class="infobox"><div class="infobox-h"><i class="ti ti-message"></i> 기타 문의사항</div><div style="font-size:12.5px;color:#CBD5E1">${cur.q}</div></div>` : ''}`;
+  } else if (tab==='email') {
+    c.innerHTML = cur.email
+      ? `<div class="ebox"><div class="ebox-h"><i class="ti ti-mail"></i> AI 생성 자동 응답 이메일<span class="sbadge ${cur.canAuto?'sb-ok':'sb-warn'}" style="margin-left:auto">${cur.canAuto?'자동 발송 가능':'확인 후 발송'}</span></div><div class="ebox-b">${cur.email}</div></div>`
+      : `<div style="text-align:center;padding:40px;color:#475569">단순 신청 접수 건입니다.<br>별도 이메일 없이 접수 확인 처리합니다.</div>`;
+  } else if (tab==='info') {
+    c.innerHTML = `<div class="igrid">
+      <div class="icard"><div class="il">교번</div><div class="iv">${cur.ybno}</div></div>
+      <div class="icard"><div class="il">소속 단과대학</div><div class="iv">${cur.dept}</div></div>
+      <div class="icard"><div class="il">과목명</div><div class="iv">${cur.subj}</div></div>
+      <div class="icard"><div class="il">휴강 일자</div><div class="iv">${cur.hdate}</div></div>
+      <div class="icard"><div class="il">보강 방식</div><div class="iv">${cur.method}</div></div>
+      <div class="icard"><div class="il">보강 예정일</div><div class="iv">${cur.mdate}</div></div>
+      <div class="icard"><div class="il">강의실 필요 여부</div><div class="iv">${cur.room}</div></div>
+      <div class="icard"><div class="il">결재번호</div><div class="iv">${cur.docno||'—'}</div></div>
+      </div>${cur.q?`<div class="infobox"><div class="infobox-h"><i class="ti ti-message"></i> 기타 문의사항</div><div style="font-size:12.5px;color:#CBD5E1">${cur.q}</div></div>`:''}`;
   } else {
-    c.innerHTML = `<div>${cur.logs.map(l => `<div class="log"><span class="lt">${l.t}</span><span class="lm">${l.m}</span></div>`).join('')}</div>`;
+    c.innerHTML = `<div>${cur.logs.map(l=>`<div class="log"><span class="lt">${l.t}</span><span class="lm">${l.m}</span></div>`).join('')}</div>`;
   }
 }
 
 function renderBtns() {
   const b = document.getElementById('btnrow');
-  if (cur.canAuto) {
-    b.innerHTML = `
-      <button class="btn btn-p" onclick="alert('✅ 자동 응답 이메일이 발송되었습니다.\\n\\n(시연용 — 실제 발송 안 됨)')"><i class="ti ti-send"></i> 자동 응답 발송</button>
-      <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
-      <button class="btn btn-ml" onclick="alert('📝 체크리스트 업데이트 제안이 저장되었습니다.\\n\\n(시연용)')"><i class="ti ti-notes"></i> 체크리스트 반영</button>`;
-  } else {
-    b.innerHTML = `
-      <button class="btn btn-d" onclick="alert('📧 확인 후 연락드리겠습니다 자동 응답이 발송되었습니다.\\n담당자 처리 후 결과를 파일에 업데이트해 주세요.\\n\\n(시연용)')"><i class="ti ti-mail"></i> '확인 후 연락' 발송</button>
-      <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
-      <button class="btn btn-ml"><i class="ti ti-device-floppy"></i> 파일에 저장</button>`;
-  }
+  b.innerHTML = cur.canAuto
+    ? `<button class="btn btn-p" onclick="alert('✅ 자동 응답 이메일이 발송되었습니다.\\n\\n(시연용)')"><i class="ti ti-send"></i> 자동 응답 발송</button>
+       <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
+       <button class="btn btn-ml" onclick="alert('📝 체크리스트 업데이트 제안이 저장되었습니다.\\n\\n(시연용)')"><i class="ti ti-notes"></i> 체크리스트 반영</button>`
+    : `<button class="btn btn-d" onclick="alert('📧 확인 후 연락드리겠습니다 자동 응답이 발송되었습니다.\\n\\n(시연용)')"><i class="ti ti-mail"></i> '확인 후 연락' 발송</button>
+       <button class="btn" onclick="setTab('email',document.querySelectorAll('.tab')[1])"><i class="ti ti-eye"></i> 응답 미리보기</button>
+       <button class="btn btn-ml"><i class="ti ti-device-floppy"></i> 파일에 저장</button>`;
 }
 
-// 페이지 로드 시 자동 실행
-loadData();
+// Apps Script에서 JSONP callback이 오면 호출됨
+// 단, Apps Script가 callback 파라미터를 지원해야 함
+// 지원 안 하면 일반 fetch로 fallback
+(async () => {
+  try {
+    const res = await fetch(APPS_URL);
+    if (res.ok) {
+      const json = await res.json();
+      clearTimeout(window._loadTimer);
+      window._onData(json);
+      return;
+    }
+  } catch(e) {}
+  // fetch 실패 시 JSONP 방식으로 시도
+  loadData();
+})();
 </script>
 </body>
 </html>
